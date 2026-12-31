@@ -1,0 +1,6 @@
+{
+  "appId": "com.cinetrack.app",
+  "appName": "CineTrack",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
